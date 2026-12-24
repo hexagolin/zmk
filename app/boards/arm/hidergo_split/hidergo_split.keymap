@@ -38,13 +38,13 @@
 
         default_layer {
 // --------------------------------------------------------------------------------------------------------------------------
-// |  ESC   |  1  |  2  |  3   |  4   |  5   |  6   |               |  7   |  8    |  9    |  0   |   +   |   =   | BSPC       |
-// |  TAB   |  Q  |  W  |  E   |  R   |  T   |                      |  Y   |  U    |  I    |  O   |   P   |   [   | ]  | ENTER |
-// |  MO    |  A  |  S  |  D   |  F   |  G   |   (knob)             |  H   |  J    |  K    |  L   |   ;   |   '   |  \    |    |
-// | LSHIFT |     |  Z  |  X   |  C   |  V   |  B   |     (knob)| ` |  N   |  M    |  ,    |  .   |   -   |     RSHIFT         |
-// | CTRL   | GUI | ALT |  MO   |                                   | SPCE         | ALTGR | MO   | GUI  |  CTRL  |    td1     |
-//                                    | BSPC |
-//                                     | SPACE| ENTER|
+// |  ESC   |  1  |  2  |  3   |  4   |  5   |  6   |               |  7   |  8    |  9    |  0   |   +   |   =   | BSPC  |
+// |  TAB   |  Q  |  W  |  E   |  R   |  T   |                      |  Y   |  U    |  I    |  O   |   P   |   [   |  ]    |  ENTER  |
+// |  MO    |  A  |  S  |  D   |  F   |  G   |(knob)|               |  H   |  J    |  K    |  L   |   ;   |   '   |  \    |
+// | LSHIFT | none|  Z  |  X   |  C   |  V   |  B   |               |(knob)|  `    |  N    |  M   |  ,    |   .   |   -   |  RSHIFT |
+// | CTRL   | GUI | ALT |  MO  | BSPC | SPACE| ENTER|                      | SPACE | ALTGR | GUI  |  MO   |  CTRL |  td1  |
+//                                    
+//                                      
 // enter is 2nd row last
 // backslash 3rd row last
 // original keymap had non-us-backslash to the right of LSHIFT, setting to none to avoid confusion since this key doesn't exist
@@ -66,7 +66,7 @@
 &trans      &trans          &trans          &trans          &trans          &trans      &trans          &trans      	&trans  	&trans      &trans     	&trans      &trans     	    &bt BT_DISC
 &trans  	&bt BT_SEL 0    &bt BT_SEL 1    &bt BT_SEL 2   	&reset          &trans                      &trans   	    &trans      &trans      &trans      &trans      &trans          &trans          &trans
 &trans      &trans          &trans          &trans          &trans          &trans      &trans      	&trans   		&trans   	&trans      &trans      &trans      &trans          &trans
-&trans      &none           &trans          &trans          &trans   	    &trans      &trans       	&trans   	    &trans      &trans      &trans      &bt BT_PRV  &bt BT_NXT      &trans          &trans
+&trans      &none           &trans          &trans          &trans   	    &trans      &trans       	&bt BT_CLR      &trans      &trans      &trans      &bt BT_PRV  &bt BT_NXT      &trans          &trans
 &trans      &trans          &trans          &trans          &trans  		&trans      &trans                          &trans                  &trans      &trans      &trans  	    &trans          &trans
             >;
 
